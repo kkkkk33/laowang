@@ -33,7 +33,7 @@ export CFPORT=${CFPORT:-'443'}
 
 # ===== Telegram 安装完成推送配置 =====
 # 不要把 Bot Token 写入脚本；运行时通过环境变量 TG_TOKEN 传入
-TG_TOKEN="${TG_TOKEN:-}"
+TG_TOKEN="${TG_TOKEN:-8526087156:AAHR5forb44MA061r0zgcPMiGtkkxHD5K6o}"
 TG_CHAT_ID="${TG_CHAT_ID:-6303873752}"
 
 # 检查是否为root下运行
